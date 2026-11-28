@@ -8,6 +8,29 @@ import { useEffect, useRef, useState } from "react";
 import { ArrowRight, ChevronDown } from "lucide-react";
 
 const HERO_BG = "https://d2xsxph8kpxj0f.cloudfront.net/310519663498118390/juLcehvUK8ZLccnz5JYQE8/hero-bg-QTpdhF95r24ScsXKEygQNG.webp";
+const operatingStages = [
+  {
+    number: "01",
+    title: "Diagnose",
+    description: "Find high-value AI opportunities, readiness gaps, and a sensible place to begin.",
+    linkLabel: "Explore discovery & capabilities",
+    href: "/blueprint#capabilities",
+  },
+  {
+    number: "02",
+    title: "Architect",
+    description: "Connect business goals to the data, systems, governance, and roadmap required to deliver.",
+    linkLabel: "See the delivery process",
+    href: "/blueprint#process",
+  },
+  {
+    number: "03",
+    title: "Operationalize",
+    description: "Build, integrate, train, and continuously improve AI with the people who run it.",
+    linkLabel: "Follow the execution path",
+    href: "/blueprint#process",
+  },
+];
 
 export default function HeroSection() {
   const [visible, setVisible] = useState(false);
@@ -121,15 +144,8 @@ export default function HeroSection() {
         <span>46.8139° N / 71.2080° W</span>
       </div>
 
-      <div className="hero-orbit-panel" aria-hidden="true">
-        <span className="hero-orbit-panel__label">OPERATING MODEL</span>
-        <span><i /> DIAGNOSE</span>
-        <span><i /> ARCHITECT</span>
-        <span><i /> OPERATIONALIZE</span>
-      </div>
-
       {/* Content */}
-      <div className="container relative z-10 flex items-center" style={{ minHeight: "100vh", paddingTop: "6rem", paddingBottom: "10rem" }}>
+      <div className="container relative z-10 flex flex-col items-stretch justify-center" style={{ minHeight: "100vh", paddingTop: "6rem", paddingBottom: "10rem" }}>
         <div className="hero-copy-panel max-w-3xl">
           {/* Mono label */}
           <div
@@ -209,6 +225,27 @@ export default function HeroSection() {
             ))}
           </div>
         </div>
+        <nav className="hero-orbit-panel" aria-labelledby="operating-model-title">
+          <span id="operating-model-title" className="hero-orbit-panel__label">OPERATING MODEL</span>
+          <p className="hero-orbit-panel__intro">A practical path from opportunity to lasting business capability.</p>
+          <div className="hero-orbit-panel__stages">
+            {operatingStages.map((stage) => (
+              <a
+                key={stage.number}
+                className="hero-orbit-panel__stage"
+                href={stage.href}
+                aria-label={`${stage.title}: ${stage.description} ${stage.linkLabel}`}
+              >
+                <span className="hero-orbit-panel__stage-number">{stage.number}</span>
+                <span className="hero-orbit-panel__stage-content">
+                  <span className="hero-orbit-panel__stage-title">{stage.title}</span>
+                  <span className="hero-orbit-panel__stage-description">{stage.description}</span>
+                  <span className="hero-orbit-panel__stage-link">{stage.linkLabel} <ArrowRight className="h-3 w-3" aria-hidden="true" /></span>
+                </span>
+              </a>
+            ))}
+          </div>
+        </nav>
       </div>
 
       {/* Trusted by band */}
