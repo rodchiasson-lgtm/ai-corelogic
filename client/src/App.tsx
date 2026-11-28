@@ -16,6 +16,7 @@ import Blueprint from "@/pages/Blueprint";
 import Blog from "@/pages/Blog";
 import BlogArticle from "./pages/BlogArticle";
 import CategoryLanding from "./pages/CategoryLanding";
+import Careers from "@/pages/Careers";
 import Training from "./pages/Training";
 
 function Router() {
@@ -27,6 +28,7 @@ function Router() {
       <Route path="/blog/:slug" component={BlogArticle} />
       <Route path="/category/:slug" component={CategoryLanding} />
       <Route path="/training" component={Training} />
+      <Route path="/careers" component={Careers} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>

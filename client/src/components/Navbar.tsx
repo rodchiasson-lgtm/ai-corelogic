@@ -20,6 +20,7 @@ const navLinks = [
   { label: "Industries", href: "/blueprint#industries" },
   { label: "AI Strategy", href: "/category/ai-strategy" },
   { label: "Insights", href: "/blog" },
+  { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/#contact" },
 ];
 

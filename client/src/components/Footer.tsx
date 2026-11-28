@@ -16,6 +16,7 @@ const footerLinks = {
     { label: "About AI-CoreLogic", href: "/#about" },
     { label: "AI Blueprint", href: "/blueprint" },
     { label: "Insights Blog", href: "/blog" },
+    { label: "Careers", href: "/careers" },
     { label: "Contact", href: "/#contact" },
   ],
   Resources: [
