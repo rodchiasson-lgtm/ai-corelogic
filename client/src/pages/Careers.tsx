@@ -3,6 +3,28 @@ import { ArrowRight, Check, MapPin } from "lucide-react";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 
+const APPLICATION_EMAIL = "admin@ai-corelogic.com";
+
+function applicationBodyForRole(roleTitle: string) {
+  return [
+    `Hello AI-CoreLogic,\n\nI’m applying for the ${roleTitle} role in London, UK.`,
+    "My CV is attached.\n\nA short note about my relevant experience:",
+    "\n\nName:\nPhone:\nLinkedIn or portfolio:",
+  ].join("\n\n");
+}
+
+function browserComposeUrl(provider: "gmail" | "outlook", subject: string, body: string) {
+  const params = new URLSearchParams({ to: APPLICATION_EMAIL, body });
+  if (provider === "gmail") {
+    params.set("view", "cm");
+    params.set("fs", "1");
+    params.set("su", subject);
+    return `https://mail.google.com/mail/?${params.toString()}`;
+  }
+  params.set("subject", subject);
+  return `https://outlook.office.com/mail/deeplink/compose?${params.toString()}`;
+}
+
 const roles = [
   {
     number: "01",
@@ -178,18 +200,36 @@ export default function Careers() {
                     </div>
                   </div>
 
-                  <a
-                    href={`mailto:admin@ai-corelogic.com?subject=${encodeURIComponent(role.emailSubject)}`}
-                    className="btn-outline-glow mt-7 inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold"
-                  >
-                    Apply by email <ArrowRight className="h-4 w-4" aria-hidden="true" />
-                  </a>
+                  <div className="mt-7 flex flex-wrap gap-3">
+                    <a
+                      href={browserComposeUrl("gmail", role.emailSubject, applicationBodyForRole(role.title))}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-primary inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold"
+                    >
+                      Compose in Gmail <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                    </a>
+                    <a
+                      href={browserComposeUrl("outlook", role.emailSubject, applicationBodyForRole(role.title))}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-outline-glow inline-flex min-h-11 items-center justify-center gap-2 rounded-lg px-4 py-2.5 text-sm font-semibold"
+                    >
+                      Open Outlook
+                    </a>
+                    <a
+                      href={`mailto:${APPLICATION_EMAIL}?subject=${encodeURIComponent(role.emailSubject)}&body=${encodeURIComponent(applicationBodyForRole(role.title))}`}
+                      className="inline-flex min-h-11 items-center justify-center rounded-lg px-3 py-2 text-sm text-slate-300 underline decoration-cyan-300/40 underline-offset-4 transition-colors hover:text-cyan-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300"
+                    >
+                      Other email app
+                    </a>
+                  </div>
                 </article>
               ))}
             </div>
 
             <p className="mt-6 text-xs leading-5 text-slate-500">
-              To apply, email your CV and a short note about the role you’re interested in to admin@ai-corelogic.com. Selecting an application link opens a draft in your email app; it won’t send anything until you choose to send it.
+              Attach your CV before sending. Gmail and Outlook open a browser compose draft; “Other email app” uses your device’s configured mail handler. Review the message and send it from your email account to <span className="select-all text-slate-300">{APPLICATION_EMAIL}</span> when ready.
             </p>
           </div>
         </section>
