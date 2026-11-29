@@ -3,6 +3,7 @@ import { ArrowDown, ArrowRight, BookOpen, Check, Copy, Database, Download, Mail,
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import { trainingCourses } from "@/lib/trainingCourses";
+import { trainingTracks } from "@/lib/trainingTracks";
 
 const architectureIcons = [Database, Workflow, Network];
 
@@ -116,8 +117,8 @@ export default function Training() {
                     <span className="mt-1 block text-sm text-slate-300">14 pages</span>
                   </div>
                 </div>
-                <a href="#agentic-training" className="mt-6 inline-flex min-h-11 w-full items-center justify-between rounded-lg border border-cyan-300/15 px-4 py-3 text-sm font-medium text-cyan-200 transition-colors hover:bg-cyan-300/[0.06] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300">
-                  View course details <ArrowRight className="h-4 w-4" aria-hidden="true" />
+                <a href="#course-library" className="mt-6 inline-flex min-h-11 w-full items-center justify-between rounded-lg border border-cyan-300/15 px-4 py-3 text-sm font-medium text-cyan-200 transition-colors hover:bg-cyan-300/[0.06] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-cyan-300">
+                  Explore learning tracks <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
               </aside>
             </div>
@@ -319,18 +320,49 @@ export default function Training() {
           </div>
         </section>
 
-        <section className="bg-[#07111F] py-14 sm:py-16">
-          <div className="container flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
-            <div>
-              <p className="mono-label mb-3">Continue learning / Build your course library</p>
-              <h2 className="max-w-2xl text-2xl font-bold leading-tight text-white sm:text-3xl" style={{ fontFamily: "var(--font-display)" }}>
-                More practical AI training can live here as it becomes available.
+        <section id="course-library" className="scroll-mt-24 border-b border-cyan-400/10 bg-[#07111F] py-14 sm:py-20" aria-labelledby="course-library-title">
+          <div className="container">
+            <div className="max-w-3xl">
+              <p className="mono-label mb-3">Course library / A progression for every starting point</p>
+              <h2 id="course-library-title" className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
+                Choose your AI learning track.
               </h2>
-              <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-400">Course listings will expand as additional training materials are added.</p>
+              <p className="mt-4 text-sm leading-6 text-slate-300 sm:text-base">
+                Start with the foundations, build applied workflows, or go deep on production architecture. Each track makes its intended level and next step clear.
+              </p>
             </div>
-            <a href="/#contact" className="btn-outline-glow inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold">
-              Talk about training needs <ArrowRight className="h-4 w-4" aria-hidden="true" />
-            </a>
+
+            <div className="mt-8 grid gap-4 lg:grid-cols-3">
+              {trainingTracks.map((track) => (
+                <article key={track.level} className="flex h-full flex-col rounded-2xl border border-white/[0.09] bg-[#050B18]/80 p-5 shadow-[0_18px_55px_rgba(0,0,0,.18)] sm:p-6">
+                  <div className="flex flex-wrap items-center justify-between gap-3">
+                    <span className={`inline-flex rounded-full border px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] ${track.accent}`}>
+                      {track.level}
+                    </span>
+                    <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-500">Track / {track.number}</span>
+                  </div>
+                  <p className="mt-6 font-mono text-[9px] uppercase tracking-[0.16em] text-slate-500">{track.status}</p>
+                  <h3 className="mt-2 text-xl font-bold leading-tight text-white" style={{ fontFamily: "var(--font-display)" }}>{track.title}</h3>
+                  <p className="mt-3 text-sm leading-6 text-slate-400">{track.audience}</p>
+                  <p className="mt-4 text-sm leading-6 text-slate-300">{track.summary}</p>
+                  <ul className="mt-5 flex-1 space-y-3 border-t border-white/[0.07] pt-4">
+                    {track.topics.map((topic) => (
+                      <li key={topic} className="flex gap-2.5 text-xs leading-5 text-slate-400">
+                        <Check className="mt-0.5 h-3.5 w-3.5 shrink-0 text-cyan-400" aria-hidden="true" />
+                        <span>{topic}</span>
+                      </li>
+                    ))}
+                  </ul>
+                  <a href={track.href} className="btn-outline-glow mt-6 inline-flex min-h-11 items-center justify-between gap-3 rounded-lg px-4 py-3 text-sm font-semibold">
+                    {track.cta} <ArrowRight className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  </a>
+                </article>
+              ))}
+            </div>
+
+            <p className="mt-5 max-w-4xl text-xs leading-5 text-slate-500">
+              The Agentic Training &amp; Inference Platform architecture guide is the current available resource in the advanced track. Beginner and intermediate tracks are pathway outlines; express interest to help shape future course materials.
+            </p>
           </div>
         </section>
       </main>
