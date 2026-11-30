@@ -21,6 +21,7 @@ const footerLinks = {
   ],
   Resources: [
     { label: "AI Insights Blog", href: "/blog" },
+    { label: "Newsletter", href: "https://rodneys-newsletter-a63831.beehiiv.com/" },
     { label: "AI Strategy Library", href: "/category/ai-strategy" },
     { label: "Financial Services Models", href: "/blueprint#industry-financial-services" },
     { label: "Start an Assessment", href: "/#contact" },
@@ -123,13 +124,25 @@ export default function Footer() {
               <ul className="space-y-2.5">
                 {links.map((link) => (
                   <li key={link.label}>
-                    <button
-                      onClick={() => handleNav(link.href)}
-                      className="text-slate-500 hover:text-cyan-400 text-sm transition-colors duration-200 text-left"
-                      style={{ fontFamily: "var(--font-body)" }}
-                    >
-                      {link.label}
-                    </button>
+                    {link.href.startsWith("https://") ? (
+                      <a
+                        href={link.href}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="text-slate-500 hover:text-cyan-400 text-sm transition-colors duration-200 text-left"
+                        style={{ fontFamily: "var(--font-body)" }}
+                      >
+                        {link.label}
+                      </a>
+                    ) : (
+                      <button
+                        onClick={() => handleNav(link.href)}
+                        className="text-slate-500 hover:text-cyan-400 text-sm transition-colors duration-200 text-left"
+                        style={{ fontFamily: "var(--font-body)" }}
+                      >
+                        {link.label}
+                      </button>
+                    )}
                   </li>
                 ))}
               </ul>

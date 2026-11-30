@@ -20,6 +20,7 @@ const navLinks = [
   { label: "Industries", href: "/blueprint#industries" },
   { label: "AI Strategy", href: "/category/ai-strategy" },
   { label: "Insights", href: "/blog" },
+  { label: "Newsletter", href: "https://rodneys-newsletter-a63831.beehiiv.com/" },
   { label: "Careers", href: "/careers" },
   { label: "Contact", href: "/#contact" },
 ];
@@ -69,8 +70,14 @@ export default function Navbar() {
     <a
       key={link.href}
       href={link.href}
+      target={link.href.startsWith("https://") ? "_blank" : undefined}
+      rel={link.href.startsWith("https://") ? "noopener noreferrer" : undefined}
       onClick={(event) => {
         if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        if (link.href.startsWith("https://")) {
+          setMobileOpen(false);
+          return;
+        }
         event.preventDefault();
         navigate(link.href);
       }}
