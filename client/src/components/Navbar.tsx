@@ -130,11 +130,17 @@ export default function Navbar() {
     <nav className={`nav-frame fixed left-0 right-0 top-0 z-50 transition-all duration-300 ${scrolled ? "nav-blur" : "bg-transparent"}`} aria-label="Main navigation">
       <div className="container">
         <div className="nav-command-bar flex h-16 items-center justify-between lg:h-20">
-          <a href="/" className="group flex items-center gap-3" aria-label="AI-CoreLogic home">
+          <a href="/" className="group flex items-center gap-2.5" aria-label="AI-CoreLogic — Intelligence for Life home">
             <img
-              src="https://d2xsxph8kpxj0f.cloudfront.net/310519663498118390/juLcehvUK8ZLccnz5JYQE8/logo_8ad417ef.png"
-              alt="AI-CoreLogic"
-              className="h-10 w-auto object-contain transition-opacity duration-200 group-hover:opacity-90 lg:h-12"
+              src="/manus-storage/public/aicorelogic-emblem_4fa24061.webp"
+              alt=""
+              aria-hidden="true"
+              className="h-10 w-10 shrink-0 rounded-full bg-[#f6f3f0] object-cover ring-1 ring-white/15 transition-opacity duration-200 group-hover:opacity-90 lg:h-11 lg:w-11"
+            />
+            <img
+              src="/manus-storage/public/aicorelogic-wordmark_7ec3304c.webp"
+              alt="AI-CoreLogic — Intelligence for Life"
+              className="h-auto w-[min(176px,40vw)] object-contain transition-opacity duration-200 group-hover:opacity-90 sm:w-[190px]"
             />
             <span className="hidden flex-col border-l border-cyan-400/20 pl-3 leading-none 2xl:flex">
               <span className="nav-system-label">AI OPERATING ARCHITECTURE</span>

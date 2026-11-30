@@ -3,7 +3,7 @@
  * Theme: Deep Intelligence — dark footer with brand links and legal
  */
 
-import { Cpu, Linkedin, Twitter, Github, MessageCircle, Youtube } from "lucide-react";
+import { Linkedin, Twitter, Github, MessageCircle, Youtube } from "lucide-react";
 
 const footerLinks = {
   Services: [
@@ -54,18 +54,18 @@ export default function Footer() {
         <div className="grid grid-cols-1 lg:grid-cols-5 gap-10 mb-12">
           {/* Brand */}
           <div className="lg:col-span-2">
-            <div className="flex items-center gap-2.5 mb-4">
-              <div className="relative w-9 h-9 flex items-center justify-center">
-                <div className="absolute inset-0 rounded-lg bg-gradient-to-br from-cyan-400 to-blue-600 opacity-20" />
-                <div className="absolute inset-0 rounded-lg border border-cyan-400/30" />
-                <Cpu className="w-5 h-5 text-cyan-400 relative z-10" strokeWidth={1.5} />
-              </div>
-              <span
-                style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "1.1rem" }}
-                className="text-white"
-              >
-                AI-<span className="gradient-text">CoreLogic</span>
-              </span>
+            <div className="mb-5 flex flex-wrap items-center gap-3">
+              <img
+                src="/manus-storage/public/aicorelogic-emblem_4fa24061.webp"
+                alt=""
+                aria-hidden="true"
+                className="h-11 w-11 shrink-0 rounded-full bg-[#f6f3f0] object-cover ring-1 ring-white/15"
+              />
+              <img
+                src="/manus-storage/public/aicorelogic-wordmark_7ec3304c.webp"
+                alt="AI-CoreLogic — Intelligence for Life"
+                className="h-auto w-[200px] max-w-full object-contain"
+              />
             </div>
             <p className="text-slate-500 text-sm leading-relaxed mb-6 max-w-xs" style={{ fontFamily: "var(--font-body)" }}>
               Precision-driven AI consulting for small to mid-sized businesses. From discovery to deployment — we make AI work for you.
