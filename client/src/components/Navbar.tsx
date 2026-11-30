@@ -142,12 +142,12 @@ export default function Navbar() {
               src="/manus-storage/public/aicorelogic-emblem_4fa24061.webp"
               alt=""
               aria-hidden="true"
-              className="h-10 w-10 shrink-0 rounded-full bg-[#f6f3f0] object-cover ring-1 ring-white/15 transition-opacity duration-200 group-hover:opacity-90 lg:h-11 lg:w-11"
+              className="h-10 w-10 shrink-0 rounded-full bg-[#f6f3f0] object-cover ring-1 ring-white/15 transition-opacity duration-200 group-hover:opacity-90 lg:h-9 lg:w-9 2xl:h-11 2xl:w-11"
             />
             <img
               src="/manus-storage/public/aicorelogic-wordmark-v2_924a668d.webp"
               alt="AI-CoreLogic — Intelligence for Life"
-              className="h-auto w-[min(176px,40vw)] object-contain transition-opacity duration-200 group-hover:opacity-90 sm:w-[190px]"
+              className="h-auto w-[min(176px,40vw)] object-contain transition-opacity duration-200 group-hover:opacity-90 sm:w-[190px] lg:w-[150px] 2xl:w-[190px]"
             />
             <span className="hidden flex-col border-l border-cyan-400/20 pl-3 leading-none 2xl:flex">
               <span className="nav-system-label">AI OPERATING ARCHITECTURE</span>
@@ -155,7 +155,7 @@ export default function Navbar() {
             </span>
           </a>
 
-          <div className="hidden items-center gap-4 xl:gap-5 lg:flex">
+          <div className="hidden items-center gap-3 xl:gap-4 lg:flex">
             {renderNavLinks(false, navLinks.slice(0, 1))}
             {desktopTrainingMenu}
             {renderNavLinks(false, navLinks.slice(1))}
