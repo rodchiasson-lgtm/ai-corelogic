@@ -152,7 +152,8 @@ export default function HeroSection() {
             className={`mono-label flex items-center gap-3 mb-6 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"}`}
           >
             <span className="pulse-dot inline-block" />
-            AI Operating Architecture / SMB Transformation
+            <span className="gradient-text font-semibold">Intelligence for Life</span>
+            <span className="hidden sm:inline"> / AI Operating Architecture / SMB Transformation</span>
           </div>
 
           {/* Main headline */}

@@ -62,13 +62,13 @@ export default function Footer() {
                 className="h-11 w-11 shrink-0 rounded-full bg-[#f6f3f0] object-cover ring-1 ring-white/15"
               />
               <img
-                src="/manus-storage/public/aicorelogic-wordmark_7ec3304c.webp"
+                src="/manus-storage/public/aicorelogic-wordmark-v2_924a668d.webp"
                 alt="AI-CoreLogic — Intelligence for Life"
                 className="h-auto w-[200px] max-w-full object-contain"
               />
             </div>
             <p className="text-slate-500 text-sm leading-relaxed mb-6 max-w-xs" style={{ fontFamily: "var(--font-body)" }}>
-              Precision-driven AI consulting for small to mid-sized businesses. From discovery to deployment — we make AI work for you.
+              Intelligence for Life. Precision-driven AI consulting for small to mid-sized businesses. From discovery to deployment, we make AI work for you.
             </p>
             <div className="text-slate-600 text-xs space-y-1 mb-6">
               <p><strong>Contact:</strong> admin@ai-corelogic.com</p>

@@ -138,7 +138,7 @@ export default function Navbar() {
               className="h-10 w-10 shrink-0 rounded-full bg-[#f6f3f0] object-cover ring-1 ring-white/15 transition-opacity duration-200 group-hover:opacity-90 lg:h-11 lg:w-11"
             />
             <img
-              src="/manus-storage/public/aicorelogic-wordmark_7ec3304c.webp"
+              src="/manus-storage/public/aicorelogic-wordmark-v2_924a668d.webp"
               alt="AI-CoreLogic — Intelligence for Life"
               className="h-auto w-[min(176px,40vw)] object-contain transition-opacity duration-200 group-hover:opacity-90 sm:w-[190px]"
             />
