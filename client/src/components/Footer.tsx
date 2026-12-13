@@ -22,6 +22,7 @@ const footerLinks = {
   Resources: [
     { label: "AI Insights Blog", href: "/blog" },
     { label: "Newsletter", href: "https://rodneys-newsletter-a63831.beehiiv.com/" },
+    { label: "Free AI Policy Kit", href: "/ai-policy-kit" },
     { label: "AI Strategy Library", href: "/category/ai-strategy" },
     { label: "Financial Services Models", href: "/blueprint#industry-financial-services" },
     { label: "Start an Assessment", href: "/#contact" },

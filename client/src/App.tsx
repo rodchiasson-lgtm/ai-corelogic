@@ -18,6 +18,7 @@ import BlogArticle from "./pages/BlogArticle";
 import CategoryLanding from "./pages/CategoryLanding";
 import Careers from "@/pages/Careers";
 import Training from "./pages/Training";
+import AiPolicyKit from "./pages/AiPolicyKit";
 
 function Router() {
   return (
@@ -29,6 +30,7 @@ function Router() {
       <Route path="/category/:slug" component={CategoryLanding} />
       <Route path="/training" component={Training} />
       <Route path="/careers" component={Careers} />
+      <Route path="/ai-policy-kit" component={AiPolicyKit} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>
