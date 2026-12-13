@@ -160,15 +160,13 @@ export default function Footer() {
             © {new Date().getFullYear()} AI-CoreLogic. All rights reserved.
           </p>
           <div className="flex gap-6">
-            {["Privacy Policy", "Terms of Service", "Cookie Policy"].map((item) => (
-              <button
-                key={item}
-                className="text-slate-600 hover:text-slate-400 text-xs transition-colors"
-                style={{ fontFamily: "var(--font-body)" }}
-              >
-                {item}
-              </button>
-            ))}
+            <a
+              href="/cookies"
+              className="text-slate-500 hover:text-slate-300 text-xs transition-colors"
+              style={{ fontFamily: "var(--font-body)" }}
+            >
+              Cookies
+            </a>
           </div>
         </div>
       </div>

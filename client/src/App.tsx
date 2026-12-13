@@ -19,6 +19,8 @@ import CategoryLanding from "./pages/CategoryLanding";
 import Careers from "@/pages/Careers";
 import Training from "./pages/Training";
 import AiPolicyKit from "./pages/AiPolicyKit";
+import Cookies from "./pages/Cookies";
+import CookieBanner from "./components/CookieBanner";
 
 function Router() {
   return (
@@ -31,6 +33,7 @@ function Router() {
       <Route path="/training" component={Training} />
       <Route path="/careers" component={Careers} />
       <Route path="/ai-policy-kit" component={AiPolicyKit} />
+      <Route path="/cookies" component={Cookies} />
       <Route path="/404" component={NotFound} />
       <Route component={NotFound} />
     </Switch>
@@ -54,6 +57,7 @@ function App() {
           />
           <Router />
       <WhatsAppWidget />
+          <CookieBanner />
         </TooltipProvider>
       </ThemeProvider>
     </ErrorBoundary>
