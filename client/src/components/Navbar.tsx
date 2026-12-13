@@ -104,7 +104,7 @@ export default function Navbar() {
       </DropdownMenuTrigger>
       <DropdownMenuContent align="center" sideOffset={14} className="w-[360px] rounded-xl border-cyan-400/20 bg-[#07111f] p-2 text-slate-100 shadow-[0_24px_80px_rgba(0,0,0,0.55)]">
         <DropdownMenuLabel className="px-3 py-3">
-          <span className="block font-mono text-[9px] uppercase tracking-[0.18em] text-cyan-400">AI Training / Course Library</span>
+          <span className="block font-mono text-xs uppercase tracking-[0.18em] text-cyan-400">AI Training / Course Library</span>
           <span className="mt-1 block text-xs font-normal leading-5 text-slate-500">Technical guides and training materials</span>
         </DropdownMenuLabel>
         <DropdownMenuSeparator className="bg-cyan-400/10" />
@@ -125,7 +125,7 @@ export default function Navbar() {
                 <span className="block text-sm font-semibold leading-5">{course.title}</span>
                 <span className="mt-1 block text-[11px] font-normal leading-4 text-slate-500">{course.subtitle}</span>
               </span>
-              <span className="font-mono text-[9px] tracking-wider text-cyan-500">{String(index + 1).padStart(2, "0")}</span>
+              <span className="font-mono text-xs tracking-wider text-cyan-500">{String(index + 1).padStart(2, "0")}</span>
             </a>
           </DropdownMenuItem>
         ))}
@@ -149,10 +149,6 @@ export default function Navbar() {
               alt="AI-CoreLogic — Intelligence for Life"
               className="h-auto w-[min(176px,40vw)] object-contain transition-opacity duration-200 group-hover:opacity-90 sm:w-[190px] lg:w-[150px] 2xl:w-[190px]"
             />
-            <span className="hidden flex-col border-l border-cyan-400/20 pl-3 leading-none 2xl:flex">
-              <span className="nav-system-label">AI OPERATING ARCHITECTURE</span>
-              <span className="nav-system-status"><i /> SYSTEMS ONLINE</span>
-            </span>
           </a>
 
           <div className="hidden items-center gap-3 xl:gap-4 lg:flex">
@@ -167,10 +163,9 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => trackSchedulingClick("call")}
-              className="nav-briefing-link text-xs font-medium text-slate-300 transition-colors duration-200 hover:text-cyan-300"
-              style={{ fontFamily: "var(--font-mono)" }}
+              className="text-sm font-medium text-slate-300 transition-colors duration-200 hover:text-cyan-300"
             >
-              00 / BOOK BRIEFING
+              Book a call
             </a>
             <a href="/#contact" className="btn-primary rounded-lg px-5 py-2.5 text-sm font-semibold">Start Assessment</a>
           </div>
@@ -225,7 +220,7 @@ export default function Navbar() {
                         <span className="block text-sm font-medium leading-5">{course.title}</span>
                         <span className="mt-1 block text-[11px] leading-4 text-slate-500">{course.subtitle}</span>
                       </span>
-                      <span className="font-mono text-[9px] text-cyan-500">{String(index + 1).padStart(2, "0")}</span>
+                      <span className="font-mono text-xs text-cyan-500">{String(index + 1).padStart(2, "0")}</span>
                     </a>
                   ))}
                 </div>

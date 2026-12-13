@@ -86,7 +86,6 @@ export default function IndustriesSection() {
         <div
           className={`mb-12 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <div className="mono-label mb-3">Industries We Serve</div>
           <h2
             id="industries-heading"
             className="text-3xl lg:text-4xl font-bold text-white"
@@ -130,12 +129,12 @@ export default function IndustriesSection() {
                 >
                   <Icon className="w-4 h-4" style={{ color: "#00D4C8" }} strokeWidth={1.5} />
                 </div>
-                <h4
+                <h3
                   className="text-white font-semibold text-sm mb-1.5"
                   style={{ fontFamily: "var(--font-display)" }}
                 >
                   {industry.name}
-                </h4>
+                </h3>
                 <p className="text-slate-500 text-xs leading-relaxed mb-3" style={{ fontFamily: "var(--font-body)" }}>
                   {industry.desc}
                 </p>

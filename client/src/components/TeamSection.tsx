@@ -39,7 +39,6 @@ export default function TeamSection() {
         <div
           className={`mb-16 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <div className="mono-label mb-3">Our Leadership</div>
           <h2
             className="text-3xl lg:text-4xl font-bold text-white"
             style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em" }}

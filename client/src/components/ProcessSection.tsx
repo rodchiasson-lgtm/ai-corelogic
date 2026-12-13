@@ -77,7 +77,6 @@ export default function ProcessSection() {
         <div
           className={`mb-16 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <div className="mono-label mb-3">How We Work</div>
           <h2
             className="text-4xl lg:text-5xl font-bold text-white mb-4"
             style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em" }}
@@ -119,17 +118,12 @@ export default function ProcessSection() {
                       <div
                         className="w-12 h-12 rounded-full flex items-center justify-center relative z-10"
                         style={{
-                          background: "linear-gradient(135deg, rgba(0,212,200,0.15) 0%, rgba(37,99,235,0.15) 100%)",
+                          background: "rgba(0,212,200,0.1)",
                           border: "1px solid rgba(0,212,200,0.3)",
                         }}
                       >
                         <Icon className="w-5 h-5" style={{ color: "#00D4C8" }} strokeWidth={1.5} />
                       </div>
-                      {/* Glow */}
-                      <div
-                        className="absolute inset-0 rounded-full opacity-30 animate-glow"
-                        style={{ background: "radial-gradient(circle, #00D4C8 0%, transparent 70%)" }}
-                      />
                     </div>
 
                     <div className="lg:mt-6">

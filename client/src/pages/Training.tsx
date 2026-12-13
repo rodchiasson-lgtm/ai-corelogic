@@ -71,11 +71,8 @@ export default function Training() {
           <div className="container relative z-10">
             <div className="grid items-center gap-10 lg:grid-cols-[1.15fr_.85fr] lg:gap-14">
               <div className="max-w-3xl">
-                <div className="mb-6 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300">
-                  <span className="pulse-dot inline-block" /> AI TRAINING / PRACTICAL SYSTEMS
-                </div>
                 <h1
-                  className="text-5xl font-extrabold leading-[1.02] tracking-[-0.045em] text-white sm:text-6xl lg:text-7xl"
+                  className="text-4xl font-extrabold leading-[1.04] tracking-[-0.03em] text-white sm:text-5xl lg:text-6xl"
                   style={{ fontFamily: "var(--font-display)" }}
                 >
                   Build the systems behind <span className="gradient-text">AI that learns and acts.</span>
@@ -98,9 +95,9 @@ export default function Training() {
                   <div className="flex h-12 w-12 items-center justify-center rounded-xl border border-cyan-300/20 bg-cyan-300/[0.07] text-cyan-300">
                     <BookOpen className="h-5 w-5" aria-hidden="true" />
                   </div>
-                  <span className="rounded-full border border-cyan-300/15 px-3 py-1 font-mono text-[9px] uppercase tracking-[0.16em] text-cyan-300">Course library</span>
+                  <span className="rounded-full border border-cyan-300/15 px-3 py-1 font-mono text-xs uppercase tracking-[0.16em] text-cyan-300">Course library</span>
                 </div>
-                <p className="mt-8 font-mono text-[10px] uppercase tracking-[0.18em] text-slate-500">Current offering / 01</p>
+                <p className="mt-8 font-mono text-xs uppercase tracking-[0.18em] text-slate-500">Current offering / 01</p>
                 <h2 className="mt-3 text-2xl font-bold leading-tight text-white" style={{ fontFamily: "var(--font-display)" }}>
                   Agentic Training &amp; Inference Platform
                 </h2>
@@ -109,11 +106,11 @@ export default function Training() {
                 </p>
                 <div className="mt-6 grid grid-cols-2 gap-3 border-t border-white/[0.07] pt-5">
                   <div>
-                    <span className="block font-mono text-[9px] uppercase tracking-[0.16em] text-slate-600">Format</span>
+                    <span className="block font-mono text-xs uppercase tracking-[0.16em] text-slate-600">Format</span>
                     <span className="mt-1 block text-sm text-slate-300">DOCX guide</span>
                   </div>
                   <div>
-                    <span className="block font-mono text-[9px] uppercase tracking-[0.16em] text-slate-600">Length</span>
+                    <span className="block font-mono text-xs uppercase tracking-[0.16em] text-slate-600">Length</span>
                     <span className="mt-1 block text-sm text-slate-300">14 pages</span>
                   </div>
                 </div>
@@ -128,7 +125,6 @@ export default function Training() {
         <section className="border-b border-white/[0.06] bg-[#07111F]/65 py-12 sm:py-16" aria-labelledby="training-approach">
           <div className="container">
             <div className="max-w-2xl">
-              <p className="mono-label mb-3">The learning path / One system, three connected layers</p>
               <h2 id="training-approach" className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                 From platform foundations to a live feedback loop.
               </h2>
@@ -139,7 +135,7 @@ export default function Training() {
                 return (
                   <article key={stage.name} className="rounded-xl border border-white/[0.08] bg-[#050B18]/75 p-5 sm:p-6">
                     <div className="flex items-center justify-between">
-                      <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-cyan-400">{stage.name}</span>
+                      <span className="font-mono text-xs uppercase tracking-[0.16em] text-cyan-400">{stage.name}</span>
                       <Icon className="h-4 w-4 text-cyan-300" aria-hidden="true" />
                     </div>
                     <p className="mt-4 text-sm leading-6 text-slate-300">{stage.description}</p>
@@ -167,7 +163,7 @@ export default function Training() {
                   <h2 id={`${course.id}-title`} className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                     {course.title}
                   </h2>
-                  <p className="mt-3 font-mono text-[10px] uppercase tracking-[0.14em] text-cyan-300">{course.subtitle}</p>
+                  <p className="mt-3 font-mono text-xs uppercase tracking-[0.14em] text-cyan-300">{course.subtitle}</p>
                   <p className="mt-7 max-w-3xl text-base leading-7 text-slate-300">{course.summary}</p>
                   <p className="mt-5 max-w-3xl text-sm leading-6 text-slate-400">{course.audience}</p>
 
@@ -195,7 +191,7 @@ export default function Training() {
 
                 <aside id="prerequisites" className="scroll-mt-24 space-y-5">
                   <div className="rounded-xl border border-cyan-300/15 bg-cyan-300/[0.035] p-5 sm:p-6">
-                    <div className="font-mono text-[10px] uppercase tracking-[0.17em] text-cyan-300">Recommended background</div>
+                    <div className="font-mono text-xs uppercase tracking-[0.17em] text-cyan-300">Recommended background</div>
                     <h3 className="mt-3 text-xl font-semibold text-white">A technical foundation helps.</h3>
                     <ul className="mt-5 space-y-4">
                       {course.recommendedPrerequisites.map((requirement) => (
@@ -210,7 +206,7 @@ export default function Training() {
                     </p>
                   </div>
                   <div className="rounded-xl border border-white/[0.08] bg-[#07111F]/70 p-5 sm:p-6">
-                    <div className="font-mono text-[10px] uppercase tracking-[0.17em] text-slate-500">Resource details</div>
+                    <div className="font-mono text-xs uppercase tracking-[0.17em] text-slate-500">Resource details</div>
                     <dl className="mt-4 space-y-3 text-sm">
                       <div className="flex justify-between gap-4"><dt className="text-slate-500">Learning format</dt><dd className="text-right text-slate-300">{course.format}</dd></div>
                       <div className="flex justify-between gap-4"><dt className="text-slate-500">Document</dt><dd className="text-right text-slate-300">DOCX · 14 pages</dd></div>
@@ -227,7 +223,6 @@ export default function Training() {
           <div className="container">
             <div className="grid gap-10 lg:grid-cols-[.8fr_1.2fr] lg:gap-14">
               <div className="max-w-lg">
-                <p className="mono-label mb-4">Course interest / 01</p>
                 <h2 id="enrollment-title" className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                   Tell us what you want to learn.
                 </h2>
@@ -235,7 +230,7 @@ export default function Training() {
                   Share your goals for the Agentic Training &amp; Inference Platform guide. Your notes help the team understand what you hope to apply.
                 </p>
                 <div className="mt-7 rounded-xl border border-cyan-300/15 bg-cyan-300/[0.035] p-5">
-                  <div className="font-mono text-[10px] uppercase tracking-[0.16em] text-cyan-300">What happens next</div>
+                  <div className="font-mono text-xs uppercase tracking-[0.16em] text-cyan-300">What happens next</div>
                   <ol className="mt-4 space-y-3 text-sm leading-6 text-slate-400">
                     <li><span className="mr-2 font-mono text-cyan-400">01</span>Fill in your contact details and learning goals.</li>
                     <li><span className="mr-2 font-mono text-cyan-400">02</span>Review the prepared message and open it in your email app.</li>
@@ -323,7 +318,6 @@ export default function Training() {
         <section id="course-library" className="scroll-mt-24 border-b border-cyan-400/10 bg-[#07111F] py-14 sm:py-20" aria-labelledby="course-library-title">
           <div className="container">
             <div className="max-w-3xl">
-              <p className="mono-label mb-3">Course library / A progression for every starting point</p>
               <h2 id="course-library-title" className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                 Choose your AI learning track.
               </h2>
@@ -336,12 +330,12 @@ export default function Training() {
               {trainingTracks.map((track) => (
                 <article key={track.level} className="flex h-full flex-col rounded-2xl border border-white/[0.09] bg-[#050B18]/80 p-5 shadow-[0_18px_55px_rgba(0,0,0,.18)] sm:p-6">
                   <div className="flex flex-wrap items-center justify-between gap-3">
-                    <span className={`inline-flex rounded-full border px-3 py-1 font-mono text-[10px] uppercase tracking-[0.14em] ${track.accent}`}>
+                    <span className={`inline-flex rounded-full border px-3 py-1 font-mono text-xs uppercase tracking-[0.14em] ${track.accent}`}>
                       {track.level}
                     </span>
-                    <span className="font-mono text-[10px] uppercase tracking-[0.12em] text-slate-500">Track / {track.number}</span>
+                    <span className="font-mono text-xs uppercase tracking-[0.12em] text-slate-500">Track / {track.number}</span>
                   </div>
-                  <p className="mt-6 font-mono text-[9px] uppercase tracking-[0.16em] text-slate-500">{track.status}</p>
+                  <p className="mt-6 font-mono text-xs uppercase tracking-[0.16em] text-slate-500">{track.status}</p>
                   <h3 className="mt-2 text-xl font-bold leading-tight text-white" style={{ fontFamily: "var(--font-display)" }}>{track.title}</h3>
                   <p className="mt-3 text-sm leading-6 text-slate-400">{track.audience}</p>
                   <p className="mt-4 text-sm leading-6 text-slate-300">{track.summary}</p>

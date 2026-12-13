@@ -69,7 +69,6 @@ export default function CategoryGrid() {
         <div
           className={`mb-16 text-center transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <div className="mono-label mb-3 flex justify-center">Explore by Topic</div>
           <h2
             className="text-4xl lg:text-5xl font-bold text-white mb-4"
             style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em" }}

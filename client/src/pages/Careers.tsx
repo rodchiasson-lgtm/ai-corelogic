@@ -106,9 +106,6 @@ export default function Careers() {
           />
           <div className="container relative z-10">
             <div className="max-w-4xl">
-              <div className="mb-6 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300">
-                <span className="pulse-dot inline-block" /> CAREERS / LONDON, UK
-              </div>
               <h1
                 className="text-5xl font-extrabold leading-[1.02] tracking-[-0.045em] text-white sm:text-6xl lg:text-7xl"
                 style={{ fontFamily: "var(--font-display)" }}
@@ -122,7 +119,7 @@ export default function Careers() {
                 <a href="#open-roles" className="btn-primary inline-flex min-h-12 items-center gap-2 rounded-lg px-5 py-3 text-sm font-semibold">
                   Explore open roles <ArrowRight className="h-4 w-4" aria-hidden="true" />
                 </a>
-                <span className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.15em] text-slate-400">
+                <span className="inline-flex items-center gap-2 font-mono text-xs uppercase tracking-[0.15em] text-slate-400">
                   <MapPin className="h-3.5 w-3.5 text-cyan-300" aria-hidden="true" /> London, United Kingdom
                 </span>
               </div>
@@ -133,7 +130,6 @@ export default function Careers() {
         <section className="border-b border-white/[0.06] bg-[#07111F]/65 py-12 sm:py-16" aria-labelledby="careers-approach">
           <div className="container grid gap-8 lg:grid-cols-[.8fr_1.2fr] lg:items-center lg:gap-14">
             <div>
-              <p className="mono-label mb-3">How we work / Learn, design, implement</p>
               <h2 id="careers-approach" className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                 Training is part of delivery—not an afterthought.
               </h2>
@@ -148,7 +144,6 @@ export default function Careers() {
           <div className="container">
             <div className="mb-9 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <p className="mono-label mb-3">Current opportunities / 02 roles</p>
                 <h2 id="open-roles-title" className="text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                   Bring practical AI into the work.
                 </h2>
@@ -161,11 +156,11 @@ export default function Careers() {
                 <article key={role.number} className="flex h-full flex-col rounded-2xl border border-cyan-300/15 bg-[#07111F]/85 p-5 shadow-[0_24px_80px_rgba(0,0,0,.22)] sm:p-7">
                   <div className="flex flex-wrap items-start justify-between gap-4">
                     <div>
-                      <p className="font-mono text-[10px] uppercase tracking-[0.17em] text-cyan-300">Role {role.number}</p>
+                      <p className="font-mono text-xs uppercase tracking-[0.17em] text-cyan-300">Role {role.number}</p>
                       <h3 className="mt-3 text-2xl font-bold text-white sm:text-3xl" style={{ fontFamily: "var(--font-display)" }}>{role.title}</h3>
-                      <p className="mt-2 font-mono text-[9px] uppercase tracking-[0.14em] text-slate-500">{role.focus}</p>
+                      <p className="mt-2 font-mono text-xs uppercase tracking-[0.14em] text-slate-500">{role.focus}</p>
                     </div>
-                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-cyan-300/15 bg-cyan-300/[0.04] px-3 py-1.5 text-[10px] text-cyan-200">
+                    <span className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-cyan-300/15 bg-cyan-300/[0.04] px-3 py-1.5 text-xs text-cyan-200">
                       <MapPin className="h-3 w-3" aria-hidden="true" /> London, UK
                     </span>
                   </div>

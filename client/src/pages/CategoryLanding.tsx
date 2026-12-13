@@ -52,7 +52,7 @@ export default function CategoryLanding() {
           <div className="container relative">
             <Link href="/blog" className="mb-8 inline-flex items-center gap-2 text-xs text-cyan-400 hover:text-cyan-300"><ArrowLeft className="h-3.5 w-3.5" />Back to Blog</Link>
             <div className="max-w-4xl">
-              <p className="mb-4 font-mono text-[10px] uppercase tracking-[0.2em] text-cyan-400">{category} / Applied knowledge</p>
+              <p className="mb-4 font-mono text-xs uppercase tracking-[0.2em] text-cyan-400">{category} / Applied knowledge</p>
               <h1 className="mb-5 text-4xl font-bold leading-tight tracking-tight text-white sm:text-5xl lg:text-6xl" style={{ fontFamily: "var(--font-display)" }}>{metadata.title}</h1>
               <p className="max-w-3xl text-base leading-7 text-slate-400 sm:text-lg">{metadata.description}</p>
               {isStrategy && <div className="mt-7 flex flex-wrap gap-3"><a href="#strategy-library" className="inline-flex min-h-12 items-center gap-2 rounded-lg bg-cyan-400/10 px-5 py-3 text-sm font-semibold text-cyan-300 ring-1 ring-cyan-400/30 hover:bg-cyan-400/15"><BookOpen className="h-4 w-4" />Explore the knowledge library</a><a href="#category-articles" className="inline-flex min-h-12 items-center gap-2 rounded-lg border border-slate-700 px-5 py-3 text-sm text-slate-300 hover:text-white">Read strategy articles<ArrowRight className="h-4 w-4" /></a></div>}
@@ -71,7 +71,7 @@ export default function CategoryLanding() {
           <div className="container">
             <h2 className="mb-8 text-2xl font-bold text-white sm:text-3xl" style={{ fontFamily: "var(--font-display)" }}>All {category} Articles</h2>
             {articles.length ? <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">{articles.map((article) => <Link key={article.id} href={`/blog/${article.slug}`} className="group flex h-full flex-col rounded-xl border border-cyan-400/15 bg-[#0D1B2E]/50 p-6 transition-colors hover:border-cyan-400/40">
-              <span className="mb-4 font-mono text-[9px] uppercase tracking-widest text-cyan-400">{article.category}</span>
+              <span className="mb-4 font-mono text-xs uppercase tracking-widest text-cyan-400">{article.category}</span>
               <h3 className="mb-3 text-lg font-semibold text-white group-hover:text-cyan-300">{article.title}</h3>
               <p className="mb-5 flex-1 text-sm leading-6 text-slate-400">{article.excerpt}</p>
               <div className="flex flex-wrap items-center justify-between gap-3 border-t border-slate-800 pt-4 text-[11px] text-slate-500"><span className="flex items-center gap-1.5"><Calendar className="h-3 w-3" />{new Date(article.date).toLocaleDateString("en-US", { month: "short", day: "numeric" })}</span><span className="flex items-center gap-1.5"><Clock className="h-3 w-3" />{article.readTime} min</span><ArrowRight className="h-4 w-4 text-cyan-400" /></div>

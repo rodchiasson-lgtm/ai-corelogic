@@ -44,11 +44,9 @@ export default function Home() {
         <StatsSection />
 
         <section id="about" aria-labelledby="orientation-title" className="relative overflow-hidden py-24 sm:py-32">
-          <div className="pointer-events-none absolute -right-20 top-1/4 h-80 w-80 rounded-full opacity-10" style={{ background: "radial-gradient(circle, #00D4C8 0%, transparent 70%)" }} />
           <div className="container relative z-10">
             <div className="grid gap-14 lg:grid-cols-[0.82fr_1.18fr] lg:items-start">
               <div>
-                <p className="mono-label mb-4">A clearer starting point / 01</p>
                 <h2 id="orientation-title" className="max-w-xl text-4xl font-bold leading-[1.08] tracking-tight text-white sm:text-5xl" style={{ fontFamily: "var(--font-display)" }}>
                   AI should work in the <span className="gradient-text">real business.</span>
                 </h2>
@@ -72,7 +70,6 @@ export default function Home() {
           <div className="container">
             <div className="mb-10 flex flex-col gap-5 sm:flex-row sm:items-end sm:justify-between">
               <div>
-                <p className="mono-label mb-3">Choose your next coordinate</p>
                 <h2 id="route-title" className="max-w-2xl text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
                   A clear route from question to capability.
                 </h2>
@@ -84,12 +81,9 @@ export default function Home() {
 
             <div className="grid gap-3 md:grid-cols-3">
               {entryPoints.map(({ number, title, detail, href, icon: Icon }) => (
-                <a key={number} href={href} className="group relative min-h-48 overflow-hidden rounded-2xl border border-slate-700/70 bg-[#0B192B] p-6 transition-all duration-200 hover:-translate-y-1 hover:border-cyan-400/40 hover:shadow-[0_18px_50px_rgba(0,212,200,0.08)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
-                  <div className="flex items-start justify-between">
-                    <span className="font-mono text-xs tracking-[0.18em] text-cyan-400">{number} / ROUTE</span>
-                    <Icon className="h-5 w-5 text-slate-500 transition-colors group-hover:text-cyan-300" strokeWidth={1.5} aria-hidden="true" />
-                  </div>
-                  <h3 className="mt-8 text-xl font-semibold text-white" style={{ fontFamily: "var(--font-display)" }}>{title}</h3>
+                <a key={number} href={href} className="group relative min-h-48 overflow-hidden rounded-2xl border border-slate-700/70 bg-[#0B192B] p-6 transition-all duration-200 hover:-translate-y-1 hover:border-cyan-400/40 hover:shadow-[0_18px_50px_rgba(0,0,0,0.35)] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
+                  <Icon className="h-6 w-6 text-cyan-400" strokeWidth={1.5} aria-hidden="true" />
+                  <h3 className="mt-6 text-xl font-semibold text-white" style={{ fontFamily: "var(--font-display)" }}>{title}</h3>
                   <p className="mt-2 max-w-xs text-sm leading-6 text-slate-400">{detail}</p>
                   <ArrowDownRight className="absolute bottom-6 right-6 h-4 w-4 text-slate-600 transition-all group-hover:translate-x-0.5 group-hover:translate-y-0.5 group-hover:text-cyan-300" aria-hidden="true" />
                 </a>
@@ -101,10 +95,8 @@ export default function Home() {
         <section className="relative overflow-hidden py-20 sm:py-24" aria-labelledby="closing-title">
           <div className="container">
             <div className="relative overflow-hidden rounded-[1.75rem] border border-cyan-400/20 bg-gradient-to-br from-[#102338] via-[#0B192B] to-[#07111F] p-8 sm:p-12 lg:p-16">
-              <div className="pointer-events-none absolute -right-10 -top-24 h-72 w-72 rounded-full opacity-15" style={{ background: "radial-gradient(circle, #00D4C8 0%, transparent 68%)" }} />
               <div className="relative z-10 grid gap-10 lg:grid-cols-[1fr_auto] lg:items-end">
                 <div>
-                  <p className="mono-label mb-4">Start with the business, not the hype</p>
                   <h2 id="closing-title" className="max-w-2xl text-3xl font-bold leading-tight text-white sm:text-5xl" style={{ fontFamily: "var(--font-display)" }}>
                     One thoughtful first step can change the whole roadmap.
                   </h2>

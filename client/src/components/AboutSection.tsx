@@ -69,7 +69,6 @@ export default function AboutSection() {
           <div
             className={`transition-all duration-700 ${visible ? "opacity-100 translate-x-0" : "opacity-0 -translate-x-8"}`}
           >
-            <div className="mono-label mb-3">Who We Are</div>
             <h2
               className="text-4xl lg:text-5xl font-bold text-white mb-6"
               style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em", lineHeight: 1.1 }}

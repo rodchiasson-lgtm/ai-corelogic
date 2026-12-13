@@ -57,7 +57,6 @@ export default function Blog() {
       <div className="py-20 relative overflow-hidden" style={{ background: "#0D1B2E" }}>
         <div className="container relative z-10">
           <div className="max-w-3xl">
-            <div className="mono-label mb-3">AI Consulting Insights</div>
             <h1
               className="text-5xl lg:text-6xl font-bold text-white mb-6"
               style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em", lineHeight: 1.1 }}
@@ -145,12 +144,12 @@ export default function Blog() {
 
                     {/* Content */}
                     <div className="p-6 flex-1 flex flex-col">
-                      <h3
+                      <h2
                         className="text-white font-bold text-lg mb-3 group-hover:text-cyan-400 transition-colors"
                         style={{ fontFamily: "var(--font-display)" }}
                       >
                         {article.title}
-                      </h3>
+                      </h2>
                       <p className="text-slate-400 text-sm leading-relaxed mb-4 flex-1" style={{ fontFamily: "var(--font-body)" }}>
                         {article.excerpt}
                       </p>
@@ -194,12 +193,12 @@ export default function Blog() {
               border: "1px solid rgba(37,99,235,0.2)",
             }}
           >
-            <h3
+            <h2
               className="text-white font-bold text-2xl mb-2"
               style={{ fontFamily: "var(--font-display)" }}
             >
               Get New Articles in Your Inbox
-            </h3>
+            </h2>
             <p className="text-slate-400 text-sm mb-6" style={{ fontFamily: "var(--font-body)" }}>
               Subscribe to our newsletter for weekly AI insights and implementation strategies.
             </p>

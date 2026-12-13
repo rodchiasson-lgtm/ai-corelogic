@@ -54,7 +54,6 @@ export default function CTABanner() {
           </svg>
 
           <div className="relative z-10 max-w-2xl">
-            <div className="mono-label mb-4">Ready to Get Started?</div>
             <h2
               className="text-3xl lg:text-5xl font-bold text-white mb-4"
               style={{ fontFamily: "var(--font-display)", letterSpacing: "-0.02em", lineHeight: 1.1 }}

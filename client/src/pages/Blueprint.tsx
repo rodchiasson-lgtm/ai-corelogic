@@ -35,13 +35,13 @@ function BlueprintIllustration() {
         <path d="M200 62V198M140 96L260 164M260 96L140 164" stroke="rgba(0,212,200,.17)" strokeWidth="1" />
       </svg>
       <div className="absolute left-1/2 top-1/2 flex h-28 w-28 -translate-x-1/2 -translate-y-1/2 flex-col items-center justify-center rounded-full border border-cyan-300/30 bg-[#081522]/90 text-center shadow-[0_0_55px_rgba(0,212,200,.13)] backdrop-blur">
-        <span className="font-mono text-[9px] uppercase tracking-[0.2em] text-cyan-300">AI / ACL</span>
+        <span className="font-mono text-xs uppercase tracking-[0.2em] text-cyan-300">AI / ACL</span>
         <span className="mt-2 text-sm font-semibold text-white" style={{ fontFamily: "var(--font-display)" }}>Operating<br />system</span>
       </div>
-      <span className="absolute left-[2%] top-[55%] font-mono text-[9px] tracking-[0.14em] text-blue-300">01 / DIAGNOSE</span>
-      <span className="absolute right-[0%] top-[36%] font-mono text-[9px] tracking-[0.14em] text-cyan-200">02 / ARCHITECT</span>
-      <span className="absolute bottom-[5%] right-[10%] font-mono text-[9px] tracking-[0.14em] text-slate-400">03 / OPERATIONALIZE</span>
-      <span className="absolute right-[6%] top-[5%] font-mono text-[8px] tracking-[0.18em] text-slate-600">FIG. 01 / SYSTEM MAP</span>
+      <span className="absolute left-[2%] top-[55%] font-mono text-xs tracking-[0.14em] text-blue-300">01 / DIAGNOSE</span>
+      <span className="absolute right-[0%] top-[36%] font-mono text-xs tracking-[0.14em] text-cyan-200">02 / ARCHITECT</span>
+      <span className="absolute bottom-[5%] right-[10%] font-mono text-xs tracking-[0.14em] text-slate-400">03 / OPERATIONALIZE</span>
+      <span className="absolute right-[6%] top-[5%] font-mono text-xs tracking-[0.18em] text-slate-600">FIG. 01 / SYSTEM MAP</span>
     </div>
   );
 }
@@ -69,9 +69,6 @@ export default function Blueprint() {
           <div className="container relative z-10">
             <div className="grid items-center gap-10 lg:grid-cols-[1.08fr_.92fr] lg:gap-14">
               <div className="max-w-3xl">
-                <div className="mb-6 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-cyan-300">
-                  <span className="pulse-dot inline-block" /> FIELD GUIDE / AI OPERATING BLUEPRINT
-                </div>
                 <h1 className="text-5xl font-extrabold leading-[1.02] tracking-[-0.045em] text-white sm:text-6xl lg:text-7xl" style={{ fontFamily: "var(--font-display)" }}>
                   Build AI into the way <span className="gradient-text">work gets done.</span>
                 </h1>
@@ -92,10 +89,10 @@ export default function Blueprint() {
 
         <nav className="border-b border-white/[0.06] bg-[#07111F]/90" aria-label="Blueprint sections">
           <div className="container flex flex-wrap items-center gap-x-7 gap-y-1 py-4">
-            <span className="mr-1 hidden font-mono text-[9px] uppercase tracking-[0.18em] text-slate-600 sm:inline">Jump to</span>
+            <span className="mr-1 hidden font-mono text-xs uppercase tracking-[0.18em] text-slate-600 sm:inline">Jump to</span>
             {chapters.map(({ id, num, label }) => (
               <a key={id} href={`#${id}`} className="group inline-flex min-h-10 items-center gap-2 text-xs text-slate-400 transition-colors hover:text-white focus-visible:rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
-                <span className="font-mono text-[9px] text-cyan-500/80">{num}</span>
+                <span className="font-mono text-xs text-cyan-500/80">{num}</span>
                 <span>{label}</span>
               </a>
             ))}
@@ -112,7 +109,6 @@ export default function Blueprint() {
         <section aria-labelledby="blueprint-close" className="border-t border-cyan-400/10 bg-[#07111F] py-16 sm:py-20">
           <div className="container flex flex-col gap-6 sm:flex-row sm:items-center sm:justify-between">
             <div>
-              <p className="mono-label mb-3">Next step / A real conversation</p>
               <h2 id="blueprint-close" className="max-w-2xl text-3xl font-bold leading-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>Start with one workflow worth improving.</h2>
             </div>
             <a href="/#contact" className="btn-primary inline-flex min-h-12 shrink-0 items-center justify-center gap-2 rounded-lg px-6 py-3 text-sm font-semibold">Start a conversation <ArrowRight className="h-4 w-4" aria-hidden="true" /></a>

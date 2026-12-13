@@ -42,7 +42,7 @@ export default function StrategyKnowledgeLibrary() {
       <div className="container">
         <div className="mb-8 grid gap-6 lg:grid-cols-[1fr_auto] lg:items-end">
           <div className="max-w-3xl">
-            <p className="mb-3 font-mono text-[10px] uppercase tracking-[0.2em] text-cyan-400">Strategy field guide / Knowledge into practice</p>
+            <p className="mb-3 font-mono text-xs uppercase tracking-[0.2em] text-cyan-400">Strategy field guide / Knowledge into practice</p>
             <h2 id="strategy-library-heading" className="text-3xl font-bold tracking-tight text-white sm:text-4xl" style={{ fontFamily: "var(--font-display)" }}>
               Build the strategy.<br /><span className="gradient-text">Understand the system.</span>
             </h2>
@@ -74,7 +74,7 @@ export default function StrategyKnowledgeLibrary() {
           {themes.map((option) => <button type="button" key={option} aria-pressed={theme === option} onClick={() => setTheme(option)} className={`min-h-10 rounded-full border px-4 py-2 text-xs transition-colors ${theme === option ? "border-cyan-400/50 bg-cyan-400/10 text-cyan-300" : "border-slate-700 bg-transparent text-slate-400 hover:border-slate-500 hover:text-white"}`}>{option}</button>)}
         </div>
         <div className="mb-6 flex items-center justify-between gap-3 border-b border-slate-800 pb-4">
-          <p className="font-mono text-[10px] uppercase tracking-wider text-slate-500" role="status" aria-live="polite">{filtered.length} playbooks · {references.length} references{query ? ` · “${query}”` : ""}</p>
+          <p className="font-mono text-xs uppercase tracking-wider text-slate-500" role="status" aria-live="polite">{filtered.length} playbooks · {references.length} references{query ? ` · “${query}”` : ""}</p>
           {(query || theme !== "All topics") && <button type="button" onClick={() => { setQuery(""); setTheme("All topics"); }} className="flex min-h-10 items-center gap-1 text-xs text-cyan-300 hover:text-white"><X className="h-3.5 w-3.5" />Clear filters</button>}
         </div>
 
@@ -87,10 +87,10 @@ export default function StrategyKnowledgeLibrary() {
           <div className="grid items-start gap-4 lg:grid-cols-2">
             {filtered.map((item) => <details key={item.id} id={`strategy-${item.id}`} className="group scroll-mt-24 overflow-hidden rounded-xl border border-cyan-400/10 bg-[#0D1B2E]/60 open:border-cyan-400/30">
               <summary className="cursor-pointer list-none p-5 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-cyan-400 sm:p-6 [&::-webkit-details-marker]:hidden">
-                <div className="mb-3 flex items-center justify-between gap-4"><span className="font-mono text-[9px] uppercase tracking-[0.16em] text-cyan-400">{item.theme}</span><ChevronDown className="h-4 w-4 shrink-0 text-slate-500 transition-transform duration-150 group-open:rotate-180 group-open:text-cyan-400" aria-hidden="true" /></div>
+                <div className="mb-3 flex items-center justify-between gap-4"><span className="font-mono text-xs uppercase tracking-[0.16em] text-cyan-400">{item.theme}</span><ChevronDown className="h-4 w-4 shrink-0 text-slate-500 transition-transform duration-150 group-open:rotate-180 group-open:text-cyan-400" aria-hidden="true" /></div>
                 <h3 className="text-lg font-semibold leading-snug text-white sm:text-xl" style={{ fontFamily: "var(--font-display)" }}>{item.title}</h3>
                 <p className="mt-3 text-sm leading-6 text-slate-400">{item.summary}</p>
-                <p className="mt-4 font-mono text-[9px] uppercase tracking-widest text-slate-500">Read playbook / {item.sources.length} source {item.sources.length === 1 ? "reference" : "references"}</p>
+                <p className="mt-4 font-mono text-xs uppercase tracking-widest text-slate-500">Read playbook / {item.sources.length} source {item.sources.length === 1 ? "reference" : "references"}</p>
               </summary>
               <div className="border-t border-cyan-400/10 px-5 pb-6 pt-5 sm:px-6">
                 <div className="space-y-5">{item.sections.map((section) => <section key={section.title}><h4 className="mb-2 text-sm font-semibold text-white">{section.title}</h4><p className="text-sm leading-7 text-slate-300">{section.body}</p></section>)}</div>
@@ -99,7 +99,7 @@ export default function StrategyKnowledgeLibrary() {
                   <ul className="space-y-3">{item.checklist.map((step) => <li key={step} className="flex gap-3 text-xs leading-6 text-slate-300"><span className="mt-1.5 h-3 w-3 shrink-0 rounded-sm border border-cyan-400/30" aria-hidden="true" />{step}</li>)}</ul>
                 </div>
                 <p className="mt-5 border-l-2 border-amber-400/40 pl-3 text-xs leading-6 text-slate-400"><strong className="text-amber-200">Important qualification: </strong>{item.caution}</p>
-                <details className="mt-5"><summary className="cursor-pointer py-2 text-xs font-semibold text-cyan-300">Source references ({item.sources.length})</summary><ul className="mt-2 space-y-3">{item.sources.map((id) => { const source = sourceMap.get(id)!; return <li key={id}><a href={source.url} target="_blank" rel="noopener noreferrer" className="flex items-start justify-between gap-2 rounded-lg border border-slate-700 p-3 text-xs leading-5 text-slate-300 transition-colors hover:border-cyan-400/30 hover:text-white"><span>{source.title}<span className="mt-1 block font-mono text-[9px] text-slate-500">{source.file} · Supplied screenshot</span></span><ExternalLink className="mt-0.5 h-3 w-3 shrink-0 text-cyan-400" aria-label="Opens in a new tab" /></a></li>; })}</ul></details>
+                <details className="mt-5"><summary className="cursor-pointer py-2 text-xs font-semibold text-cyan-300">Source references ({item.sources.length})</summary><ul className="mt-2 space-y-3">{item.sources.map((id) => { const source = sourceMap.get(id)!; return <li key={id}><a href={source.url} target="_blank" rel="noopener noreferrer" className="flex items-start justify-between gap-2 rounded-lg border border-slate-700 p-3 text-xs leading-5 text-slate-300 transition-colors hover:border-cyan-400/30 hover:text-white"><span>{source.title}<span className="mt-1 block font-mono text-xs text-slate-500">{source.file} · Supplied screenshot</span></span><ExternalLink className="mt-0.5 h-3 w-3 shrink-0 text-cyan-400" aria-label="Opens in a new tab" /></a></li>; })}</ul></details>
               </div>
             </details>)}
           </div>
@@ -108,7 +108,7 @@ export default function StrategyKnowledgeLibrary() {
             <p className="mb-5 text-xs leading-6 text-slate-400">All {knowledge.sources.length} supplied screenshots are indexed. Original author names and attribution remain visible in each image. Some sources overlap; related material is consolidated into playbooks rather than repeated.</p>
             <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">{references.map((source) => <a key={source.id} href={source.url} target="_blank" rel="noopener noreferrer" className="group overflow-hidden rounded-xl border border-slate-700 bg-[#0D1B2E] outline-none transition-colors hover:border-cyan-400/40 focus-visible:ring-2 focus-visible:ring-cyan-400">
               <div className="flex h-48 items-center justify-center overflow-hidden border-b border-slate-700 bg-[#050B18]"><img src={source.url} alt={`Original supplied reference: ${source.title}`} loading="lazy" decoding="async" className="h-full w-full object-contain" width={942} height={2048} /></div>
-              <div className="p-4"><p className="mb-2 font-mono text-[9px] tracking-wide text-slate-500">{source.file}</p><h3 className="text-sm font-semibold leading-6 text-white group-hover:text-cyan-300">{source.title}</h3><span className="mt-3 flex items-center gap-2 text-[11px] text-cyan-300">Open full reference<ExternalLink className="h-3 w-3" /></span></div>
+              <div className="p-4"><p className="mb-2 font-mono text-xs tracking-wide text-slate-500">{source.file}</p><h3 className="text-sm font-semibold leading-6 text-white group-hover:text-cyan-300">{source.title}</h3><span className="mt-3 flex items-center gap-2 text-[11px] text-cyan-300">Open full reference<ExternalLink className="h-3 w-3" /></span></div>
             </a>)}</div>
           </>
         )}

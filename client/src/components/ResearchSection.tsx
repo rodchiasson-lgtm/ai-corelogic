@@ -67,7 +67,6 @@ export default function ResearchSection() {
         <div
           className={`mb-16 transition-all duration-700 ${visible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-6"}`}
         >
-          <div className="mono-label mb-3">Knowledge & Insights</div>
           <div className="flex flex-col lg:flex-row lg:items-end lg:justify-between gap-4">
             <h2
               className="text-4xl lg:text-5xl font-bold text-white"
